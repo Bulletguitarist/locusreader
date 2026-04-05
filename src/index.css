@@ -1,0 +1,56 @@
+@import '@fontsource/lora/400.css';
+@import '@fontsource/lora/400-italic.css';
+@import '@fontsource/lora/500.css';
+@import '@fontsource/lora/600.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --text-primary: #1a1208;
+  --text-muted: #5a4e42;
+  --bg-primary: #faf8f4;
+  --bg-secondary: #f5f2ec;
+  --border: #d8d0c4;
+  --accent: #7a4f2a;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-primary: #f0ebe0;
+    --text-muted: #b0a898;
+    --bg-primary: #1c1a17;
+    --bg-secondary: #232018;
+    --border: #3a3630;
+    --accent: #c49a6c;
+  }
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection { background: rgba(122, 79, 42, 0.2); }
+
+.drop-cap::first-letter {
+  float: left;
+  font-size: 4.2em;
+  line-height: 0.78;
+  margin: 0.04em 0.12em 0 0;
+  color: var(--accent);
+  font-weight: 600;
+  font-family: var(--font-serif);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
